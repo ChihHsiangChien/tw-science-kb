@@ -1,0 +1,9 @@
+unit_id,grade,semester,subject,chapter,topic,curriculum_codes,file_path
+bio-7a-ch00-01-scientific-method,7,上,生物,緒論-1,探究自然的科學方法,po-IV-1;po-IV-2;pe-IV-1,grade-07/unit-00-scientific-method/textbook.md
+bio-7a-ch01-01-life-phenomena,7,上,生物,1-1,生物與生命現象,Da-IV-2;Fc-IV-1,grade-07/unit-01-life-phenomena/textbook.md
+bio-7a-ch01-02-cell-structure,7,上,生物,1-2,動植物細胞構造,Da-IV-1;Da-IV-2,grade-07/unit-01-cell-structure/textbook.md
+bio-7a-ch01-03-membrane-transport,7,上,生物,1-3,物質進出細胞的方式,Da-IV-1;Fc-IV-2,grade-07/unit-01-membrane-transport/textbook.md
+bio-7a-ch02-03-photosynthesis,7,上,生物,2-3,光合作用,Bc-IV-3;Bc-IV-4,grade-07/unit-02-photosynthesis/textbook.md
+bio-7b-ch01-01-cell-and-meiotic-division,7,下,生物,1-1,細胞分裂與減數分裂,Da-IV-4;Ga-IV-1,grade-07/unit-01-cell-and-meiotic-division/textbook.md
+bio-7b-ch02-01-genes-and-inheritance,7,下,生物,2-1,基因與遺傳,Ga-IV-1;Ga-IV-6,grade-07/unit-02-genes-and-inheritance/textbook.md
+bio-7b-ch04-02-energy-flow-and-carbon-cycle,7,下,生物,4-2,能量的流動與物質的循環,Bd-IV-1;Bd-IV-2;Bd-IV-3,grade-07/unit-04-energy-flow-and-carbon-cycle/textbook.md

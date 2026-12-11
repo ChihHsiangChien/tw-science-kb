@@ -1,0 +1,26 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Raw spreadsheets & binary source files (keep KB pure text)
+*.xlsx
+*.xls
+*.ods
+*.numbers
+*.pdf
+
+# Temporary files
+*.tmp
+*.bak

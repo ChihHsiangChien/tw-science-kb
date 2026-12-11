@@ -1,0 +1,124 @@
+{
+  "version": "1.0",
+  "nodes": [
+    {
+      "unit_id": "bio-7a-ch00-01-scientific-method",
+      "grade": 7,
+      "semester": "上",
+      "topic": "探究自然的科學方法",
+      "curriculum_codes": [
+        "po-IV-1",
+        "po-IV-2",
+        "pe-IV-1"
+      ]
+    },
+    {
+      "unit_id": "bio-7a-ch01-01-life-phenomena",
+      "grade": 7,
+      "semester": "上",
+      "topic": "生物與生命現象",
+      "curriculum_codes": [
+        "Da-IV-2",
+        "Fc-IV-1"
+      ]
+    },
+    {
+      "unit_id": "bio-7a-ch01-02-cell-structure",
+      "grade": 7,
+      "semester": "上",
+      "topic": "動植物細胞構造",
+      "curriculum_codes": [
+        "Da-IV-1",
+        "Da-IV-2"
+      ]
+    },
+    {
+      "unit_id": "bio-7a-ch01-03-membrane-transport",
+      "grade": 7,
+      "semester": "上",
+      "topic": "物質進出細胞的方式",
+      "curriculum_codes": [
+        "Da-IV-1",
+        "Fc-IV-2"
+      ]
+    },
+    {
+      "unit_id": "bio-7a-ch02-03-photosynthesis",
+      "grade": 7,
+      "semester": "上",
+      "topic": "光合作用",
+      "curriculum_codes": [
+        "Bc-IV-3",
+        "Bc-IV-4"
+      ]
+    },
+    {
+      "unit_id": "bio-7b-ch01-01-cell-and-meiotic-division",
+      "grade": 7,
+      "semester": "下",
+      "topic": "細胞分裂與減數分裂",
+      "curriculum_codes": [
+        "Da-IV-4",
+        "Ga-IV-1"
+      ]
+    },
+    {
+      "unit_id": "bio-7b-ch02-01-genes-and-inheritance",
+      "grade": 7,
+      "semester": "下",
+      "topic": "基因與遺傳",
+      "curriculum_codes": [
+        "Ga-IV-1",
+        "Ga-IV-6"
+      ]
+    },
+    {
+      "unit_id": "bio-7b-ch04-02-energy-flow-and-carbon-cycle",
+      "grade": 7,
+      "semester": "下",
+      "topic": "能量的流動與物質的循環",
+      "curriculum_codes": [
+        "Bd-IV-1",
+        "Bd-IV-2",
+        "Bd-IV-3"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "bio-7a-ch00-01-scientific-method",
+      "to": "bio-7a-ch01-01-life-phenomena",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "bio-7a-ch01-01-life-phenomena",
+      "to": "bio-7a-ch01-02-cell-structure",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "bio-7a-ch01-02-cell-structure",
+      "to": "bio-7a-ch01-03-membrane-transport",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "bio-7a-ch01-03-membrane-transport",
+      "to": "bio-7a-ch02-03-photosynthesis",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "bio-7a-ch02-03-photosynthesis",
+      "to": "bio-7b-ch01-01-cell-and-meiotic-division",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "bio-7b-ch01-01-cell-and-meiotic-division",
+      "to": "bio-7b-ch02-01-genes-and-inheritance",
+      "relation": "prerequisite"
+    },
+    {
+      "from": "bio-7b-ch02-01-genes-and-inheritance",
+      "to": "bio-7b-ch04-02-energy-flow-and-carbon-cycle",
+      "relation": "prerequisite"
+    }
+  ]
+}
